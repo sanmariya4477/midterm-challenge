@@ -7,133 +7,147 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Navigation bar -->
-  <header id="top">
-    <nav class="navbar">
-      <!-- Logo SVG -->
-      <div class="logo">
-        <svg width="50" height="50" viewBox="0 0 100 100">
-          <circle cx="50" cy="50" r="40" fill="green"/>
-          <text x="50%" y="55%" text-anchor="middle" fill="white" font-size="20" font-family="Arial">MC</text>
-        </svg>
-      </div>
 
-      <ul>
-        <li><a href="#top">Top</a></li>
-        <li><a href="#intro">Introduction</a></li>
-        <li><a href="#palestine">Palestine</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="#bottom">Bottom</a></li>
-      </ul>
-    </nav>
-  </header>
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar">
+    <div class="logo">
+      <svg viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="40" fill="green"/>
+        <text x="50%" y="55%" text-anchor="middle" fill="white" font-size="20" font-family="Arial">MC</text>
+      </svg>
+    </div>
 
-  <!-- Introduction -->
+    <ul class="nav-links">
+      <li><a href="#top">Top</a></li>
+      <li><a href="#intro">Introduction</a></li>
+      <li><a href="#palestine">Palestine</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#bottom">Bottom</a></li>
+    </ul>
+
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <ul class="mobile-menu">
+    <li><a href="#top">Top</a></li>
+    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#palestine">Palestine</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#bottom">Bottom</a></li>
+  </ul>
+
+  <!-- ===== Introduction ===== -->
   <section id="intro" class="intro">
     <h1>Build Your Mindset</h1>
     <p>This section covers half height of laptop screen.</p>
   </section>
 
-  <!-- Palestine Cards -->
+  <!-- ===== Palestine Cards ===== -->
   <section id="palestine" class="cards">
-    <h2>Palestine Governorates</h2>
+    <h2 style="text-align:center;">Palestine Governorates</h2>
     <div class="card-container">
-  <div class="card">
-    <img src="images/bethlehem.jpg" alt="Bethlehem">
-    <h3>Bethlehem</h3>
-    <p>Known for the Church of the Nativity, birthplace of Jesus.</p>
-  </div>
 
-  <div class="card">
-    <img src="images/hebron.jpg" alt="Hebron">
-    <h3>Hebron</h3>
-    <p>Famous for the Ibrahimi Mosque and glass/ceramic crafts.</p>
-  </div>
+      <div class="card">
+        <img src="images/bethlehem.jpg" alt="Bethlehem">
+        <h3>Bethlehem</h3>
+        <p>Known for the Church of the Nativity, birthplace of Jesus.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/jenin.jpg" alt="Jenin">
-    <h3>Jenin</h3>
-    <p>Rich agricultural land, often called the "breadbasket of Palestine".</p>
-  </div>
+      <div class="card">
+        <img src="images/hebron.jpg" alt="Hebron">
+        <h3>Hebron</h3>
+        <p>Famous for the Ibrahimi Mosque and glass/ceramic crafts.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/jericho.jpg" alt="Jericho">
-    <h3>Jericho</h3>
-    <p>One of the oldest cities in the world, near the Dead Sea.</p>
-  </div>
+      <div class="card">
+        <img src="images/jenin.jpg" alt="Jenin">
+        <h3>Jenin</h3>
+        <p>Rich agricultural land, often called the "breadbasket of Palestine".</p>
+      </div>
 
-  <div class="card">
-    <img src="images/nablus.jpg" alt="Nablus">
-    <h3>Nablus</h3>
-    <p>Known for Nablus soap and Kunafa dessert.</p>
-  </div>
+      <div class="card">
+        <img src="images/jericho.jpg" alt="Jericho">
+        <h3>Jericho</h3>
+        <p>One of the oldest cities in the world, near the Dead Sea.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/qalqilya.jpg" alt="Qalqilya">
-    <h3>Qalqilya</h3>
-    <p>Small city famous for agriculture and its zoo.</p>
-  </div>
+      <div class="card">
+        <img src="images/nablus.jpg" alt="Nablus">
+        <h3>Nablus</h3>
+        <p>Known for Nablus soap and Kunafa dessert.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/quds.jpg" alt="Quds">
-    <h3>Quds (Jerusalem)</h3>
-    <p>Holy city with Al-Aqsa Mosque and Dome of the Rock.</p>
-  </div>
+      <div class="card">
+        <img src="images/qalqilya.jpg" alt="Qalqilya">
+        <h3>Qalqilya</h3>
+        <p>Small city famous for agriculture and its zoo.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/ramallah.jpg" alt="Ramallah">
-    <h3>Ramallah</h3>
-    <p>Political and cultural hub of Palestine.</p>
-  </div>
+      <div class="card">
+        <img src="images/quds.jpg" alt="Quds">
+        <h3>Quds (Jerusalem)</h3>
+        <p>Holy city with Al-Aqsa Mosque and Dome of the Rock.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/deir-al-balah.jpg" alt="Deir al-Balah">
-    <h3>Deir al-Balah</h3>
-    <p>Located in Gaza Strip, famous for palm trees.</p>
-  </div>
+      <div class="card">
+        <img src="images/ramallah.jpg" alt="Ramallah">
+        <h3>Ramallah</h3>
+        <p>Political and cultural hub of Palestine.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/gaza.jpg" alt="Gaza">
-    <h3>Gaza</h3>
-    <p>Historic coastal city, rich in culture and heritage.</p>
-  </div>
+      <div class="card">
+        <img src="images/deir-al-balah.jpg" alt="Deir al-Balah">
+        <h3>Deir al-Balah</h3>
+        <p>Located in Gaza Strip, famous for palm trees.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/khan-yunis.jpg" alt="Khan Yunis">
-    <h3>Khan Yunis</h3>
-    <p>Important city in southern Gaza Strip.</p>
-  </div>
+      <div class="card">
+        <img src="images/gaza.jpg" alt="Gaza">
+        <h3>Gaza</h3>
+        <p>Historic coastal city, rich in culture and heritage.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/rafah.jpg" alt="Rafah">
-    <h3>Rafah</h3>
-    <p>Border city between Gaza and Egypt.</p>
-  </div>
+      <div class="card">
+        <img src="images/khan-yunis.jpg" alt="Khan Yunis">
+        <h3>Khan Yunis</h3>
+        <p>Important city in southern Gaza Strip.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/tulkarm.jpg" alt="Tulkarm">
-    <h3>Tulkarm</h3>
-    <p>Located near the Mediterranean coast, with fertile lands.</p>
-  </div>
+      <div class="card">
+        <img src="images/rafah.jpg" alt="Rafah">
+        <h3>Rafah</h3>
+        <p>Border city between Gaza and Egypt.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/tubas.jpg" alt="Tubas">
-    <h3>Tubas</h3>
-    <p>Known for agriculture and rural traditions.</p>
-  </div>
+      <div class="card">
+        <img src="images/tulkarm.jpg" alt="Tulkarm">
+        <h3>Tulkarm</h3>
+        <p>Located near the Mediterranean coast, with fertile lands.</p>
+      </div>
 
-  <div class="card">
-    <img src="images/salfit.jpg" alt="Salfit">
-    <h3>Salfit</h3>
-    <p>Located in the central West Bank, surrounded by olive groves.</p>
-  </div>
-</div>
+      <div class="card">
+        <img src="images/tubas.jpg" alt="Tubas">
+        <h3>Tubas</h3>
+        <p>Known for agriculture and rural traditions.</p>
+      </div>
 
+      <div class="card">
+        <img src="images/salfit.jpg" alt="Salfit">
+        <h3>Salfit</h3>
+        <p>Located in the central West Bank, surrounded by olive groves.</p>
+      </div>
+
+    </div>
   </section>
 
-  <!-- Contact Form -->
+  <!-- ===== Contact Form ===== -->
   <section id="contact" class="contact">
-    <h2>Contact Me</h2>
+    <h2 style="text-align:center;">Contact Me</h2>
     <form>
       <input type="text" name="name" placeholder="Your Name" required>
       <input type="text" name="subject" placeholder="Subject" required>
@@ -146,16 +160,33 @@
     </form>
   </section>
 
-  <!-- Footer -->
+  <!-- ===== Footer ===== -->
   <footer id="bottom">
     <p>&copy; 2025 Midterm Challenge. All rights reserved.</p>
     <button id="goTop">Go to Top</button>
   </footer>
 
+  <!-- ===== JavaScript ===== -->
   <script>
     // Go to top button
     const btn = document.getElementById("goTop");
     btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    // Hamburger menu
+    const hamburger = document.querySelector(".hamburger");
+    const mobileMenu = document.querySelector(".mobile-menu");
+    const mobileLinks = document.querySelectorAll(".mobile-menu a");
+
+    hamburger.addEventListener("click", () => {
+      mobileMenu.style.display = mobileMenu.style.display === "flex" ? "none" : "flex";
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.style.display = "none";
+      });
+    });
   </script>
+
 </body>
 </html>
